@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="222" viewBox="0 0 1000 222" role="img" aria-labelledby="title desc">
+  <title id="title">Two requests for the last seat</title>
+  <desc id="desc">The rule is exactly one confirmed booking. Turning both people away and double-booking the seat both fail the test.</desc>
+  <style>
+    text { font-family: "Helvetica Neue",Arial,"Liberation Sans",sans-serif; fill: #f3f7ff }
+    .cap { font-size: 17px; font-weight: 700; letter-spacing: 2px; fill: #a6bce7 }
+    .head { font-size: 34px; font-weight: 700 }
+    .result { font-size: 22px; font-weight: 700 }
+    .note { font-size: 19px; fill: #c4d1ec }
+    .pass { fill: #83f1c7 }
+    .mark { fill: none; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round }
+  </style>
+  <rect width="1000" height="222" rx="20" fill="#10213c"/>
+  <path fill="#88a8ff" d="M35 33h8v17h-8z M48 38h8v12h-8z M61 28h8v22h-8z"/>
+  <text x="84" y="49" class="cap">AI SQUAD V2</text>
+  <text x="33" y="106" class="head">One seat left.</text>
+  <text x="33" y="148" class="head">Two requests.</text>
+  <text x="35" y="188" class="note">Both arrive at the same time.</text>
+  <path d="M346 29v164" stroke="#395171" stroke-width="2"/>
+  <rect x="375" y="81" width="598" height="60" rx="12" fill="#144646"/>
+  <g class="mark" stroke="#ffad97">
+    <path d="M401 39l16 16m0-16-16 16M401 167l16 16m0-16-16 16"/>
+    <path d="M398 111l8 8 15-17" stroke="#83f1c7"/>
+  </g>
+  <g class="result">
+    <text x="446" y="54">0 bookings</text>
+    <text x="446" y="118" class="pass">1 booking</text>
+    <text x="446" y="182">2 bookings</text>
+  </g>
+  <g font-size="19">
+    <text x="635" y="54" class="note">Both customers turned away</text>
+    <text x="635" y="118" class="pass">One booking, one “Sold out”</text>
+    <text x="635" y="182" class="note">The same seat sold twice</text>
+  </g>
+</svg>
