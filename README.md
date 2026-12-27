@@ -10,7 +10,7 @@ I assign an epic in Jira. The squad builds, tests and reviews each ticket, merge
 
 **Why a browser?** A new page once passed its tests and its review, and its ticket was closed. The demo I opened was still the old one. Now nothing I can see counts as finished until the squad has used it and I have seen the pictures.
 
-- **I decide what gets built and what is good enough.** Only a person approves an epic or merges to `main`.
+- **I decide what gets built and what is good enough.** What I can see comes to me with pictures, and the rest finishes by itself. Only a person merges to `main`.
 - **Agents get no keys to Jira or GitHub.** Their code is tested in a sealed container without a network.
 - **It survives interruptions.** Each step is recorded in SQLite before it happens. The tests stop the service at each of its writes and expect exactly one pull request.
 - **Spending has limits,** for each ticket and for each day.
